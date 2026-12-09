@@ -14,8 +14,8 @@ window.CV = {
   },
 
   summary: {
-    en: 'Senior Frontend Engineer with 7+ years of experience building scalable web applications using JavaScript, TypeScript, React, Redux, Vue.js, HTML, and SCSS. Experienced in HR/workforce management, iGaming and smart TV domains. Strong background in developing complex frontend modules, integrating REST APIs, improving performance, refactoring legacy code, and leading frontend delivery. Worked as a key/lead developer on large-scale projects, combining hands-on development with technical leadership, code reviews, mentoring, and cross-functional collaboration.',
-    ru: 'Senior Frontend Engineer с опытом более 7 лет в создании масштабируемых веб-приложений на JavaScript, TypeScript, React, Redux, Vue.js, HTML и SCSS. Работал в доменах HR и управления персоналом, iGaming и Smart TV. Большой опыт разработки сложных фронтенд-модулей, интеграции REST API, оптимизации производительности, рефакторинга legacy-кода и руководства фронтенд-разработкой. Был ключевым и ведущим разработчиком на крупных проектах, совмещая практическую разработку с техническим лидерством, код-ревью, менторством и кросс-функциональным взаимодействием.'
+    en: 'Senior Frontend Engineer with 7+ years of experience building scalable web applications using JavaScript, TypeScript, React, Next.js, Redux, Vue.js, HTML, and SCSS. Experienced in HR/workforce management, iGaming and smart TV domains. Strong background in developing complex frontend modules, integrating REST APIs, improving performance, refactoring legacy code, and leading frontend delivery. Worked as a key/lead developer on large-scale projects, combining hands-on development with technical leadership, code reviews, mentoring, and cross-functional collaboration.',
+    ru: 'Senior Frontend Engineer с опытом более 7 лет в создании масштабируемых веб-приложений на JavaScript, TypeScript, React, Next.js, Redux, Vue.js, HTML и SCSS. Работал в доменах HR и управления персоналом, iGaming и Smart TV. Большой опыт разработки сложных фронтенд-модулей, интеграции REST API, оптимизации производительности, рефакторинга legacy-кода и руководства фронтенд-разработкой. Был ключевым и ведущим разработчиком на крупных проектах, совмещая практическую разработку с техническим лидерством, код-ревью, менторством и кросс-функциональным взаимодействием.'
   },
 
   highlights: [
@@ -26,7 +26,7 @@ window.CV = {
 
   skills: [
     { group: 'Languages', items: ['JavaScript', 'TypeScript', 'HTML5', 'CSS3', 'SQL'] },
-    { group: 'Frontend', items: ['React', 'Redux', 'Vue.js', 'SCSS', 'Responsive Design', 'SPA', 'Component Architecture'] },
+    { group: 'Frontend', items: ['React', 'Next.js', 'Redux', 'Vue.js', 'SCSS', 'Responsive Design', 'SPA', 'Component Architecture'] },
     { group: 'State Management', items: ['Redux', 'Context API', 'Pinia'] },
     { group: 'API & Backend', items: ['REST API', 'Node.js', 'Express', 'Sequelize'] },
     { group: 'Testing', items: ['Jest', 'React Testing Library', 'Postman'] },
