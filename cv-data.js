@@ -69,7 +69,7 @@ window.CV = {
       ]
     },
     {
-      company: 'Maxbitsolution',
+      company: 'MaxbitSolution',
       country: { en: 'Belarus', ru: 'Беларусь' },
       kind: { en: 'iGaming Company', ru: 'iGaming-компания' },
       from: '2025-09', to: '2026-07',
@@ -82,22 +82,22 @@ window.CV = {
           },
           bullets: {
             en: [
-              'Developed and maintained complex frontend modules for an iGaming platform using Vue.js, TypeScript, JavaScript, HTML, and SCSS.',
-              'Implemented key product features related to player accounts, wallet/balance management, bonuses, promotions, lotteries, and game-related flows.',
-              'Integrated frontend features with REST APIs, handling user data, transactions, bonus logic, validation, and complex business rules.',
-              'Improved application performance, loading speed, and user experience across high-traffic product areas.',
-              'Participated in code reviews, refactoring, debugging, and technical discussions to improve code quality and maintainability.',
-              'Contributed to frontend state management, form handling, validation, routing, and data synchronization between UI and backend services.',
-              'Managed application state using Pinia.'
+              'To support seasonal promotions, built CMS-driven bonus-store banners with responsive artwork, localized countdowns and progress indicators, showing campaigns within configured dates.',
+              'To expand game discovery, implemented the Themes section with CMS-backed collections, localized navigation and filters, enabling players to browse themed games.',
+              'Added withdrawal-verification prompts and confirmation entry points in the cashier, transaction history and header payout list, connecting pending-payment alerts to the OTP verification flow.',
+              'Modernized legacy Vue modules by replacing mixins with shared composables for game loading and live chat, and extracting typed payment helpers with unit tests to reduce duplicated logic.',
+              'Centralized game-filter analytics in a reusable TypeScript composable, capturing sorting, providers, categories and apply/reset actions with page context for consistent interaction tracking.',
+              'Modernized frontend quality tooling with ESLint 9 flat configuration and a dedicated Vue/TypeScript type-check command; refactored Jest tests to use isolated component mounting and focused fixtures.',
+              'Streamlined homepage resources by removing unused dependencies and icons and restricting font preloading to required WOFF2 variants.'
             ],
             ru: [
-              'Разрабатывал и поддерживал сложные фронтенд-модули iGaming-платформы на Vue.js, TypeScript, JavaScript, HTML и SCSS.',
-              'Реализовывал ключевые продуктовые функции: аккаунты игроков, управление кошельком и балансом, бонусы, промоакции, лотереи и игровые сценарии.',
-              'Интегрировал фронтенд с REST API: пользовательские данные, транзакции, бонусная логика, валидация и сложные бизнес-правила.',
-              'Улучшал производительность, скорость загрузки и пользовательский опыт в высоконагруженных разделах продукта.',
-              'Участвовал в код-ревью, рефакторинге, отладке и технических обсуждениях для повышения качества и поддерживаемости кода.',
-              'Работал над управлением состоянием, обработкой форм, валидацией, маршрутизацией и синхронизацией данных между UI и бэкендом.',
-              'Управлял состоянием приложения с помощью Pinia.'
+              'Для поддержки сезонных акций разработал баннеры магазина бонусов, управляемые через CMS: с адаптивными изображениями, локализованным обратным отсчётом и индикаторами прогресса сезона. Акции отображаются в заданный период.',
+              'Для расширения способов поиска игр реализовал раздел «Темы»: подборки из CMS, навигацию с учётом языка пользователя и фильтры для просмотра тематических игр.',
+              'Добавил уведомления о необходимости подтверждения вывода средств и действия для перехода к подтверждению в кассе, истории операций и списке выплат в шапке сайта. Связал уведомления об ожидающих выплатах со сценарием OTP-проверки.',
+              'Модернизировал устаревшие Vue-модули: заменил mixins общими composables для загрузки игр и чата поддержки, выделил типизированные вспомогательные функции для работы с платежами и покрыл их unit-тестами, чтобы сократить дублирование логики.',
+              'Централизовал аналитику фильтров игр в переиспользуемом TypeScript-composable: добавил отслеживание сортировки, провайдеров, категорий, применения и сброса фильтров с контекстом страницы.',
+              'Обновил инструменты контроля качества: внедрил flat configuration для ESLint 9 и отдельную команду проверки типов Vue/TypeScript. Переработал Jest-тесты, используя изолированное монтирование компонентов и небольшие наборы тестовых данных под конкретные сценарии.',
+              'Оптимизировал состав ресурсов главной страницы: удалил неиспользуемые зависимости и иконки, ограничил предзагрузку шрифтов необходимыми вариантами WOFF2.'
             ]
           },
           tags: ['Vue.js', 'TypeScript', 'Pinia', 'SCSS', 'REST API']
