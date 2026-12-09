@@ -170,7 +170,9 @@
     CV.experience.forEach(function (job) {
       html += '<li class="job">';
       html += '<header class="job-head"><div><h3 class="company">' + esc(job.company) + '</h3>';
-      html += '<p class="company-meta">' + [t(job.kind), t(job.country)].filter(Boolean).map(esc).join(' · ') + '</p></div>';
+      html += '<p class="company-meta">' + [t(job.kind), t(job.country)].filter(Boolean).map(esc).join(' · ') + '</p>';
+      if (job.website) html += '<p class="company-meta"><a href="' + esc(job.website) + '" target="_blank" rel="noopener">' + esc(job.website.replace(/^https?:\/\//, '')) + '</a></p>';
+      html += '</div>';
       html += '<p class="job-period">' + esc(period(job.from, job.to, false)) + '</p></header>';
       job.projects.forEach(function (p) { html += renderProject(p); });
       html += '</li>';
