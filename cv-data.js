@@ -52,19 +52,19 @@ window.CV = {
           roles: [{ title: 'Freelance Frontend Developer', from: '2026-08', to: '2026-09' }],
           bullets: {
             en: [
-              'Independently built a wedding invitation platform with React, TypeScript, and the Next.js App Router.',
+              'Independently built a wedding invitation platform with React, TypeScript, Next.js, and Node.js.',
               'Built reusable React templates and server-rendered personalized invitations at unique URLs.',
               'Stored RSVPs in PostgreSQL via Prisma and built a private dashboard with attendance filters.',
               'Integrated the Telegram Bot API for new order alerts and automated email notifications for guest RSVPs.'
             ],
             ru: [
-              'Самостоятельно разработал платформу свадебных приглашений на React, TypeScript и Next.js App Router.',
+              'Самостоятельно разработал платформу свадебных приглашений на React, TypeScript, Next.js и Node.js.',
               'Создал переиспользуемые React-шаблоны и персонализированные приглашения с серверным рендерингом по уникальным URL.',
               'Реализовал хранение ответов гостей (RSVP) в PostgreSQL через Prisma и закрытую панель управления с фильтрами по статусу участия.',
               'Интегрировал Telegram Bot API для оповещений о новых заказах и автоматические email-уведомления об ответах гостей.'
             ]
           },
-          tags: ['React', 'TypeScript', 'Next.js', 'PostgreSQL', 'Prisma', 'Telegram Bot API']
+          tags: ['React', 'TypeScript', 'Next.js', 'Node.js', 'PostgreSQL', 'Prisma', 'Telegram Bot API']
         }
       ]
     },
